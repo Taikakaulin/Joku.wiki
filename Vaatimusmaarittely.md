@@ -19,12 +19,11 @@ Sisällysluettelo ?
 
 
 ## Johdatus
+Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mahdolliset käyttötarkoitukset. On hyvä tietää, että otimme huomioon monia asiakasmalleja ja sovelsimme tehtävänomaiseen tarkoitukseen.
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
+```
   * Oleellista lukijalle ?
-
+```
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
@@ -79,16 +78,12 @@ Tunnistetut asiakasprofiilit
 
 Esimerkkejä! korvatkaa
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+  * Asiakas 1, Jarmo Purnu, 28, tradenomi, Muurame
+  * Asiakas 2, Matias Moilanen, ??, hanttihommia, asuinpaikka ei tiedossa
+  * Asiakas 3, Simo Selin, 55, Turvallisuus/hygienia tarkastaja, Kaupungissa
 
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+  * [Linkki asiakasprofiileihin](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
