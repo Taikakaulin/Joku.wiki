@@ -126,7 +126,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-* lorem ipsum
+* lorem ipsum![asiakaspolku_matias](http://i.imgur.com/QNHjbT6.png)
 * Blue Print-kuva ?
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
