@@ -117,7 +117,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
 ### Asiakaspolku Jarmo Purnun näkökulmasta
-![Jarmo Purnu]()
+![Jarmo Purnu](http://i.imgur.com/u6IOfta.png)
 * lorem ipsum
 * Blue Print-kuva ?
 
