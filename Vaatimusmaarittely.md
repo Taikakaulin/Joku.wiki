@@ -139,34 +139,25 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Ominaisuus 1 - Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Käyttäjä voi soittaa videopuheluita Petcapsuleen.
+  * Suojattu yhtäys, puhelu muodostetaan uudelleen jos katkeaa, voidaan soittaa 3g, LTE, Wi-Fi, Lemmikinkestävä näyttölaite, Kamera, Internet valmiudet.
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 2
+### Ominaisuus 2 - Lisälaiteportti
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Portti johon käyttäjä voi helposti yhdistää petcapsule yhteensopivan lisälaitteen.
+  * Datansiirtoportti, interface, ajuri
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 3
+### Ominaisuus 3 - Hälytys
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Yhdistää Petcapsulen hälytys palveluun.
+  * Internet valmiudet, hälytys anturi, sireeni, API hälytys palveluun
   * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
