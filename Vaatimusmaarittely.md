@@ -116,19 +116,19 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-
+### Asiakaspolku Jarmo Purnun näkökulmasta
+![Jarmo Purnu]()
 * lorem ipsum
 * Blue Print-kuva ?
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-
+### Asiakaspolku Matias Moilasen näkökulmasta
+![Matias Moilanen]()
 * lorem ipsum
 * Blue Print-kuva ?
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-
+### Asiakaspolku Simo Selin näkökulmasta
+![Simo Selin](http://i.imgur.com/D9tEYB4.png)
 * lorem ipsum
 * Blue Print-kuva ?
 
@@ -184,6 +184,7 @@ ohjelmiston osa-alueita/lohkoja?
    * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 3
+![Simo](http://i.imgur.com/9OXuapw.png)
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ## Riskit  (Risks)
