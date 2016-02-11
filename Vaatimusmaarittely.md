@@ -131,6 +131,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
+![Asiakaspolku_Simo](http://imgur.com/D9tEYB4)
 * lorem ipsum
 * Blue Print-kuva ?
 
@@ -186,7 +187,7 @@ ohjelmiston osa-alueita/lohkoja?
    * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 3
-
+![UseCase_Simo](http://imgur.com/9OXuapw)
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ## Riskit  (Risks)
