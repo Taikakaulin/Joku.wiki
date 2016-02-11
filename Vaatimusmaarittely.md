@@ -118,20 +118,13 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku Jarmo Purnun näkökulmasta
 ![Jarmo Purnu](http://i.imgur.com/u6IOfta.png)
-* lorem ipsum
-* Blue Print-kuva ?
 
 
 ### Asiakaspolku Matias Moilasen näkökulmasta
 ![Matias Moilanen](http://i.imgur.com/QNHjbT6.png)
-* lorem ipsum
-* Blue Print-kuva ?
 
 ### Asiakaspolku Simo Selin näkökulmasta
 ![Simo Selin](http://i.imgur.com/D9tEYB4.png)
-* lorem ipsum
-* Blue Print-kuva ?
-
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
