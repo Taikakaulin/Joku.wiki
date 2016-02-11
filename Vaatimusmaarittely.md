@@ -123,7 +123,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 
 ### Asiakaspolku Matias Moilasen näkökulmasta
-![Matias Moilanen]()
+![Matias Moilanen](http://i.imgur.com/QNHjbT6.png)
 * lorem ipsum
 * Blue Print-kuva ?
 
@@ -176,7 +176,7 @@ ohjelmiston osa-alueita/lohkoja?
    * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 2
-
+![Matias](http://i.imgur.com/fZ3T9Md.png)
    * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 3
