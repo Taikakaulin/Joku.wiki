@@ -9,7 +9,7 @@ Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Dokumentin omistaja on Pet Capsule Oy
 
 
 
