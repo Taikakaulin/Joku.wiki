@@ -76,8 +76,6 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
-
   * Asiakas 1, Jarmo Purnu, 28, tradenomi, Muurame
   * Asiakas 2, Matias Moilanen, ??, hanttihommia, asuinpaikka ei tiedossa
   * Asiakas 3, Simo Selin, 55, Turvallisuus/hygienia tarkastaja, Kaupungissa
