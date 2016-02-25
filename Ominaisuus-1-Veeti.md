@@ -10,13 +10,13 @@ Lisälaiteportti on PetCapsuleen tuleva portti, jonka avulla voidaan kytkeä lis
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Use Case 1](link to use case)
 * [Use Case 1](link to use case)
 
 
-### Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat (User Stories)
 
 * _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
