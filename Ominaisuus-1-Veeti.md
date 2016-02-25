@@ -18,8 +18,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Stories)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Käyttäjänä haluan, että voin helposti kytkeä lisälaitteita PetCapsuleen, ilman suurempia ongelmia._
+* _Kehittäjänä toivon, että lisälaiteportti ei aiheuttaisi suurempia kytkentäongelmia._
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -29,7 +29,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* 
 * Tervehdysviesti on pääkäyttäjän muokattavissa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
