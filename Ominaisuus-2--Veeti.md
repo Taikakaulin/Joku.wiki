@@ -26,7 +26,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ![](http://i.imgur.com/PEaJXWo.png)
 ![](http://i.imgur.com/UOl1bSF.png)
-
+![](http://i.imgur.com/qEoFzdn.png)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
