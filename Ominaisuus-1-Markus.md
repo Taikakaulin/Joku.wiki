@@ -20,7 +20,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * _Käyttäjä on reissussa ja eläin sairaistui._
 * _Hoitaja tuli hoitamaan eläintä._
-#3
 
 ### Käyttöliittymänäkymä/mock
 
