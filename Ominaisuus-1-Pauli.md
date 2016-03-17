@@ -27,7 +27,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ![](http://i.imgur.com/scha4J8.png)
 ![](http://i.imgur.com/vip4jaE.jpg)
 ![](http://i.imgur.com/PTwLllh.jpg)
-[Linkki](https://ninjamock.com/s/TZ11S)
+[Linkki Mockiin](https://ninjamock.com/s/TZ11S)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
