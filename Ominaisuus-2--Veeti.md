@@ -24,7 +24,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](http://imgur.com/PEaJXWo)
+![](http://i.imgur.com/PEaJXWo.png)
+![](http://i.imgur.com/UOl1bSF.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
