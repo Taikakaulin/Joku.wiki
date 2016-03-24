@@ -12,17 +12,17 @@
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Tutkitaan lentääkö pallo ampuessa.
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tutkitaan, ettei pallo lennä liian kovaa, mutta silti riittävän pitkälle.
 
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
   * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [https://github.com/Taikakaulin/Joku/wiki/Ominaisuus-2--Veeti](Pallokone)
 
 ### Alkutilanne (Pre-state): 
 
