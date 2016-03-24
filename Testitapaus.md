@@ -1,14 +1,13 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : Pallokone ampuminen
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Veeti
+  * Testitapauksen hyväksyjä: Hyväskyjä
+  * Luontipvm : 24.03.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 24.03.2016 - Hyväksyjä - testitapaus hyväksytty
+* versio 0.1 - 24.03.2016 - Veeti - testitapaus luotu
 
 ### Testin kuvaus
 
@@ -20,7 +19,7 @@ Tutkitaan, ettei pallo lennä liian kovaa, mutta silti riittävän pitkälle.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [REQID10202]() Pallokoneen täytyy ampua pallo koneesta 
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: []()
 
@@ -41,7 +40,7 @@ Pallokone on valmiustilassa.
 
 ### Huomioitava testin aikana
 
-
+* Pallokoneessa tulee olla palloja
 
 ### Testin lopputilanne (End-State)
 
