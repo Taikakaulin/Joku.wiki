@@ -22,33 +22,32 @@ Tutkitaan, ettei pallo lennä liian kovaa, mutta silti riittävän pitkälle.
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
   * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [https://github.com/Taikakaulin/Joku/wiki/Ominaisuus-2--Veeti](Pallokone)
+  * Ominaisuus: []()
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Pallokone on valmiustilassa.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+1. Pallokone on valmiustilassa
+2. Kone vastaanottaa ampumis kutsun
+3. Koneen palloa heittävät moottorit käynnistyvät
+4. Kone syöttää yhden pallon moottoreille
+5. Pallo lentää koneesta
+6. Kone odottaa uutta ampumis kutsua tietyn ajan
+7. Kone sammuttaa moottorit
+8. Kone siirtyy takaisin valmiustilaan
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+Pallokone on valmiustilassa.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Pallo lentää koneesta
+FAIL Pallo ei poistu koneesta
