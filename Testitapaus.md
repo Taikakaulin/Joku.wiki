@@ -48,5 +48,5 @@ Pallokone on valmiustilassa.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Pallo lentää koneesta--
-FAIL Pallo ei poistu koneesta
+--PASS Pallo lentää koneesta
+--FAIL Pallo ei poistu koneesta
