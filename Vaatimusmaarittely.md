@@ -160,8 +160,8 @@ ohjelmiston osa-alueita/lohkoja?
    * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 2
-![Matias](http://i.imgur.com/fZ3T9Md.png)
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+![](http://i.imgur.com/fZ3T9Md.png)
+   * [Pallokone](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 3
 ![Simo](http://i.imgur.com/9OXuapw.png)
