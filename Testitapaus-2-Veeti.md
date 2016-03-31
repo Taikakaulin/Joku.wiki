@@ -1,50 +1,51 @@
-### Testitapaus ID  : Pallokone tyhjä
+### Testitapaus ID  : Kirjautumisen epäonnistuminen/tunnuksien unohtaminen
 
-  * Testitapauksen suunnittelija: Veeti
-  * Testitapauksen hyväksyjä: Hyväskyjä
-  * Luontipvm : 24.03.2016
+  * Testitapauksen suunnittelija: Pauli
+  * Testitapauksen hyväksyjä: Hyväksyjä
+  * Luontipvm : 31.03.2016
 
 ### Päivityshistoria
 
-* versio 0.1 - 24.03.2016 - Hyväksyjä - testitapaus hyväksytty
-* versio 0.1 - 24.03.2016 - Veeti - testitapaus luotu
+* versio 0.1 - 31.03.2016 - Hyväksyjä - testitapaus hyväksytty
+* versio 0.1 - 31.03.2016 - Pauli- testitapaus luotu
 
 ### Testin kuvaus
-
-Tutkitaan toimiiko kone odotetusti pallokoneen ollessa tyhjä
+Tutkitaan, että miten menetellä jos sisäänkirjautuminen epäonnistuu
 
 ### Testin tavoite
 
-Tarkastetaan, ettei pallokone yritä ampua palloa koneesta sen ollessa tyhjä.
+Käyttäjän auttaminen ja opasteet kirjautumisessa aiheutuvissa ongelmissa
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Pallokoneen ei tule yrittää ampumisfunktiota
+  * Vaatimus: [REQID10202]() Käyttäjällä mahdollisuus vaihtaa salasana
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: []()
 
 ### Alkutilanne (Pre-state): 
 
-Pallokone on valmiustilassa.
+KIrjautumisruutu
 
 ### Testiaskeleet (Test Steps)
 
-1. Pallokone on valmiustilassa
-2. Kone vastaanottaa ampumis kutsun
-3. Kone tutkii onko koneessa palloja
-4. Kone ilmoittaa käyttäjälle, että se on tyhjä
-5. Kone siirtyy takaisin valmiustilaan
+1. Sovellus on sisäänkirjautumisvaiheessa
+2. Käyttäjä syöttää tunnukset tai kirjautuu Facebookin tunnuksilla
+3. Palvelin tarkista kirjautumistunnuksen ja salasanan
+4. Käyttäjä unohtanut salasanan
+5. Käyttäjä vaihtaa salasanan linkistä, jossa opastus
+6. Käyttäjä kirjautuu uusilla tunnuksilla sisään
 
 ### Huomioitava testin aikana
 
-* Pallokoneen tulee olla tyhjä
+* Salasanan pitää olla väärä/unohdettu
+
 
 ### Testin lopputilanne (End-State)
 
-Pallokone on valmiustilassa.
+Käyttäjä kirjautuu sisään uusilla tunnuksilla
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kone ilmoittaa käyttäjälle olevansa tyhjä
+PASS Sovellus ilmoittaa käyttäjälle, että salasana on väärä
 
-FAIL Pallokone yrittää laukaista pallon, vaikka se on tyhjä
+FAIL Käyttäjä ei pääse kirjautumaan sisään, PetCapsulen tunnuksilla (Käyttäjällä ei ole Facebookkia)
