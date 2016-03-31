@@ -25,7 +25,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ![](http://i.imgur.com/UOl1bSF.png)
 ![](http://i.imgur.com/qEoFzdn.png)
-[Linkki](https://ninjamock.com/s/TF21S)
+
+[Mockup Linkki](https://ninjamock.com/s/TF21S)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
