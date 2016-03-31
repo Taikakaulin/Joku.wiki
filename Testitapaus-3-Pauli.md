@@ -1,4 +1,4 @@
-### Testitapaus ID  : Sisäänkirjautumisongelma
+### Testitapaus ID  : Videopuhelun epäonnistuminen/Suoratoiston laadun heikkeneminen
 
   * Testitapauksen suunnittelija: Pauli
   * Testitapauksen hyväksyjä: Hyväskyjä
