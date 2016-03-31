@@ -12,8 +12,8 @@ VideoPuhelu -ominaisuudella voi soittaa videopuhelun lemmikilleen, mikä toimii 
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+* [http://i.imgur.com/8oC9KS8.png](link to use case)
+
 
 
 ### Alustavat käyttäjätarinat (User Stories)
@@ -32,26 +32,27 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* 
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Sisään voi kirjautua myös facebookin avulla.
+* Käyttäjä voi vaihtaa salasanan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Sovellus ilmoittaa sisäänkirjautumisessa aiheutuvan virheen pop-uppina
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Virheilmotuksen muodon on noudatettava standardia ZZZ123.1
+* PetCapsule ei julkaise facebookissa mitään, jos käyttäjä päättää kirjautua sillä sisään
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Salasanojen ja tunnuksien tallentuminen serveriin
 
 
-### Aikataulu/Roadmap
+
 
 
 
