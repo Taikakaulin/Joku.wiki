@@ -12,8 +12,7 @@ Pallokone on laite joka voidaan kytkeä lisälaiteporttiin.
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](http://i.imgur.com/fZ3T9Md.png)
-* [Use Case 1](link to use case)
+![Use Case 1](http://i.imgur.com/fZ3T9Md.png)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
