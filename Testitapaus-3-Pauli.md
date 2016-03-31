@@ -1,4 +1,4 @@
-### Testitapaus ID  : Pallokone tyhjä
+### Testitapaus ID  : Sisäänkirjautumisongelma
 
   * Testitapauksen suunnittelija: Pauli
   * Testitapauksen hyväksyjä: Hyväskyjä
