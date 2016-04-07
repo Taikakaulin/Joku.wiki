@@ -45,6 +45,3 @@ Pallokone on heittänyt yhden pallon.
 
 Pallokonetta käytetään keskimäärin alle 10 kertaa päivässä.
 
-### Muuta
-
--
