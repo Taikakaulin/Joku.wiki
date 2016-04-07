@@ -29,8 +29,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
 ### Toimittaja
 
-  * Toimittajat Oy
-  * Toimituskatu 1
+* Toimittajat Oy, Toimituskatu 1
 
 ### Aikataulu
 
