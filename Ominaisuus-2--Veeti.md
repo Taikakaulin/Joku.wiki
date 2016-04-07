@@ -17,9 +17,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että voin leikittää lemmikkiäni myös ollessani poissa kotoa_
+* _Kehittäjänä haluan, että pallokoneen toiminnallisuutta voidaan muokata_
 
 ### Käyttöliittymänäkymä/mock
 
@@ -30,17 +29,16 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Pallokoneen tulee heittää pallo sopivalla voimakkuudella
+* Pallokoneen ohjaus löytyy suoraan PetCapsule Äpistä
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Pallokoneen toiminnallisuus on suojattu, jottei kone voi ampua palloja liian kovaa
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Jos pallojen ampuminen on jossain kiellettyä niin ei myydä siellä
 
 
 ### Testauksessa huomioitavaa:
