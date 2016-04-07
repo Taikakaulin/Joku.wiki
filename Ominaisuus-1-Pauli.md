@@ -37,7 +37,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Sovellus ilmoittaa sisäänkirjautumisessa aiheutuvan virheen pop-uppina
+* On oltava hyvät suojausalgoritmit, ettei käyttäjätunnuksia voida varastaa.
+* Sovelluksen tulisi käyttää mahdollisimman vähän RAM muistia
 
 
 ### Ominaisuuteen liittyvät rajaukset
