@@ -20,10 +20,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * _Käyttäjänä haluan, että voin leikittää lemmikkiäni myös ollessani poissa kotoa_
 * _Kehittäjänä toivon, että pallokoneen toiminnallisuutta voidaan muokata_
 
-### Käyttöliittymänäkymä/mock
-
-![](http://i.imgur.com/UOl1bSF.png)
-![](http://i.imgur.com/qEoFzdn.png)
+### Käyttöliittymänäkymä/mock¨
 
 [Mockup Linkki](https://ninjamock.com/s/TF21S)
 
