@@ -17,11 +17,6 @@ Tutkitaan lentääkö pallo ampuessa.
 
 Tutkitaan, ettei pallo lennä liian kovaa, mutta silti riittävän pitkälle.
 
-### Linkit
-
-  * Vaatimus: Pallokoneen täytyy ampua pallo koneesta 
-  * Ominaisuus: Pallokone
-
 ### Alkutilanne (Pre-state): 
 
 Pallokone on valmiustilassa.
