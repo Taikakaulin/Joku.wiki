@@ -63,15 +63,6 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
 ![](http://i.imgur.com/1yiA9EG.png)
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
-
-
-
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
 ### Asiakaspolku Jarmo Purnun näkökulmasta
