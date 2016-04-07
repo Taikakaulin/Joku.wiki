@@ -25,12 +25,13 @@ Pallokone on valmiustilassa.
 
 1. Pallokone on valmiustilassa
 2. Kone vastaanottaa ampumis kutsun
-3. Koneen palloa heittävät moottorit käynnistyvät
-4. Kone syöttää yhden pallon moottoreille
-5. Pallo lentää koneesta
-6. Kone odottaa uutta ampumis kutsua tietyn ajan
-7. Kone sammuttaa moottorit
-8. Kone siirtyy takaisin valmiustilaan
+3. Kone tutkii onko koneessa palloja
+4. Koneen palloa heittävät moottorit käynnistyvät
+5. Kone syöttää yhden pallon moottoreille
+6. Pallo lentää koneesta
+7. Kone odottaa uutta ampumis kutsua tietyn ajan
+8. Kone sammuttaa moottorit
+9. Kone siirtyy takaisin valmiustilaan
 
 ### Huomioitava testin aikana
 
