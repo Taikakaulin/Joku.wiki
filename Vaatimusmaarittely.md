@@ -83,7 +83,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
   * Käyttäjä voi soittaa videopuheluita Petcapsuleen.
   * Suojattu yhtäys, puhelu muodostetaan uudelleen jos katkeaa, voidaan soittaa 3g, LTE, Wi-Fi, Lemmikinkestävä näyttölaite, Kamera, Internet valmiudet.
   * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Testit:
 
 ### Ominaisuus 2 - Lisälaiteportti
 
