@@ -82,28 +82,28 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
   * Käyttäjä voi soittaa videopuheluita Petcapsuleen.
   * Suojattu yhtäys, puhelu muodostetaan uudelleen jos katkeaa, voidaan soittaa 3g, LTE, Wi-Fi, Lemmikinkestävä näyttölaite, Kamera, Internet valmiudet.
-  * UI-Näkymä ?
+  * [[Ominaisuus 1 Videopuhelu]]
   * Testit:
 
 ### Ominaisuus 2 - Lisälaiteportti
 
   * Portti johon käyttäjä voi helposti yhdistää petcapsule yhteensopivan lisälaitteen.
   * Datansiirtoportti, interface, ajuri
-  * UI-Näkymä ?
+  * [[Ominaisuus 2 Lisälaiteportti]]
   * Testit: 
 
 ### Ominaisuus 3 - Hälytys
 
   * Yhdistää Petcapsulen hälytys palveluun.
   * Internet valmiudet, hälytys anturi, sireeni, API hälytys palveluun
-  * UI-Näkymä ?
+  * [[Ominaisuus 3 Hälytys]]
   * Testit:
 
 ### Ominaisuus 4 - Pallokone
 
   * Heittää palloa, lemmikin leikittämismielessä
   * Ohjelma-osuus, pallot, heitto voimakkuus
-  * UI-Näkymä ?
+  * [[Ominaisuus 4 Pallokone]]
   * Testit: 
 
 ## Käyttötapaukset
