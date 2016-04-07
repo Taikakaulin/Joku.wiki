@@ -17,11 +17,6 @@ Tutkitaan, että tomimiiko videopuhelu ongelmitta
 
 Tarkastetaan, ettei toiston laatu ei heikkene.
 
-### Linkit
-
-  * Vaatimus: [REQID10202]() Video ei huononna resoluutiota
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: []()
 
 ### Alkutilanne (Pre-state): 
 
