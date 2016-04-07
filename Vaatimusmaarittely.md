@@ -84,14 +84,14 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
   * [[Ominaisuus 1 Videopuhelu]]
   * Käyttäjä voi soittaa videopuheluita Petcapsuleen.
   * Suojattu yhteys, puhelu muodostetaan uudelleen jos katkeaa, voidaan soittaa 3g, LTE, Wi-Fi, Lemmikinkestävä näyttölaite, Kamera, Internet valmiudet.
-  * Testit:
+  * Testit:[[Testi Kirjautuminen_epäonnistunut]] , [[Testi Videopuhelu_epäonnistunut]]
 
 ### Ominaisuus 2 - Lisälaiteportti
 
   * [[Ominaisuus 2 Lisälaiteportti]]
   * Portti johon käyttäjä voi helposti yhdistää petcapsule yhteensopivan lisälaitteen.
   * Datansiirtoportti, interface, ajuri
-  * Testit:[[Testi Kirjautuminen_epäonnistunut]] , [[Testi Videopuhelu_epäonnistunut]]
+  * Testit:
 
 ### Ominaisuus 3 - Hälytys
 
