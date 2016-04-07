@@ -90,14 +90,21 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
   * Portti johon käyttäjä voi helposti yhdistää petcapsule yhteensopivan lisälaitteen.
   * Datansiirtoportti, interface, ajuri
   * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Testit: 
 
 ### Ominaisuus 3 - Hälytys
 
   * Yhdistää Petcapsulen hälytys palveluun.
   * Internet valmiudet, hälytys anturi, sireeni, API hälytys palveluun
   * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Testit:
+
+### Ominaisuus 4 - Pallokone
+
+  * Heittää palloa, lemmikin leikittämismielessä
+  * Ohjelma-osuus, pallot, heitto voimakkuus
+  * UI-Näkymä ?
+  * Testit: 
 
 ## Käyttötapaukset
 
