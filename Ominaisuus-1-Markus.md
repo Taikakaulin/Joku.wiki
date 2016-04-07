@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Hälytyksen avulla hätätilanteessa paikalle tulee henkilö.
+Sovellus ilmoittaa oven auki jäämisestä ja eläimen kapsulista poistumisesta
 
 
 ### Käyttötapaukset (Use Cases)
@@ -28,25 +28,13 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Hälytyksen päälle laittaminen
+* Hälytys
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* Hälytys tarkastelee pitääkö hälyyttää
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-
-
-
-### Aikataulu/Roadmap
-
-
-
