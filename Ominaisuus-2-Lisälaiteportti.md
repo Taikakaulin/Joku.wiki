@@ -12,7 +12,7 @@ Lisälaiteportti on PetCapsuleen tuleva portti, jonka avulla voidaan kytkeä lis
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-![Use Case 1](http://i.imgur.com/Tvp4Z0I.png)
+[[Käyttötapaus Lisälaiteportti]]
 
 
 ### Alustavat käyttäjätarinat (User Stories)
