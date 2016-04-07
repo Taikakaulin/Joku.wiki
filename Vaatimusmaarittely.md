@@ -105,7 +105,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
   * [[Ominaisuus 4 Pallokone]]
   * Heittää palloa, lemmikin leikittämismielessä
   * Ohjelma-osuus, pallot, heitto voimakkuus
-  * Testit: 
+  * Testit: [[Testi Pallokone_ampuminen]], [[Testi Pallokone_tyhjä]]
 
 ## Käyttötapaukset
 
