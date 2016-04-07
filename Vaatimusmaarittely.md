@@ -18,10 +18,6 @@ Dokumentin omistaja on Pet Capsule Oy
 ## Johdatus
 Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mahdolliset käyttötarkoitukset. On hyvä tietää, että otimme huomioon monia asiakasmalleja ja sovelsimme tehtävänomaiseen tarkoitukseen.
 
-```
-  * Täältä löytyy petcapsuleen liittyvää tietoa ja suunitelmia
-```
-
 
 ### Tilaaja
 
