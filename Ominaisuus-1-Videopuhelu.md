@@ -54,8 +54,12 @@ VideoPuhelu -ominaisuudella voi soittaa videopuhelun lemmikilleen, mikä toimii 
 
 ### Testauksessa huomioitavaa:
 
-* [[https://github.com/Taikakaulin/Joku/wiki/Testi-Kirjautuminen_ep%C3%A4onnistunut]]
-* [[https://github.com/Taikakaulin/Joku/wiki/Testi-Videopuhelu_ep%C3%A4onnistunut]]
+* [Testi: Kirjautuminen epäonnistui.](https://github.com/Taikakaulin/Joku/wiki/Testi-Kirjautuminen_ep%C3%A4onnistunut)
+**Jotta tiedetään miten tältä vältytään!!
+* [Testi Videopuhelu epäonnnistunut](https://github.com/Taikakaulin/Joku/wiki/Testi-Videopuhelu_ep%C3%A4onnistunut)
+**Jotta saadaan optimoitua videopuhelu täydelliseksi!!
+
+
 
 
 
