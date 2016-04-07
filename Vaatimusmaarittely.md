@@ -60,12 +60,10 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-  * Asiakas 1, Jarmo Purnu, 28, tradenomi, Muurame
-  * Asiakas 2, Matias Moilanen, ??, hanttihommia, asuinpaikka ei tiedossa
-  * Asiakas 3, Simo Selin, 55, Turvallisuus/hygienia tarkastaja, Kaupungissa
+* Asiakas 1, Jarmo Purnu, 28, tradenomi, Muurame
+* Asiakas 2, Matias Moilanen, ??, hanttihommia, asuinpaikka ei tiedossa
+* Asiakas 3, Simo Selin, 55, Turvallisuus/hygienia tarkastaja, Kaupungissa
 
-
-  * [Linkki asiakasprofiileihin](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
