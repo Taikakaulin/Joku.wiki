@@ -114,8 +114,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
 ### Asiakaspolku Jarmo Purnun näkökulmasta
 ![Jarmo Purnu](http://i.imgur.com/u6IOfta.png)
 
