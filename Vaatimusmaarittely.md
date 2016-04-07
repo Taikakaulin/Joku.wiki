@@ -128,9 +128,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Ominaisuus 1 - Videopuhelu
 
