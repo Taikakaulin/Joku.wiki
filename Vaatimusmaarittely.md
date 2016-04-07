@@ -13,9 +13,6 @@ Dokumentin omistaja on Pet Capsule Oy
 
 
 
-## Sisältö
-
-Sisällysluettelo ?
 
 
 ## Johdatus
