@@ -4,7 +4,7 @@ Pallokoneella ammutaan yksi pallo.
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](http://i.imgur.com/fZ3T9Md.png)
 
 Alkuperäinen lähde: wikipedia.org
 
