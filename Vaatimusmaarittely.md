@@ -54,7 +54,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
 ### Sidosryhmät (Stakeholders)
 
-* Tennispallo OY, Pallojen valmistaja 
+* Pet CO, palveluntarjoaja, lemmikkipuhelinliittymä
 * Rahoittaja1, yrityksen osakas, Massikeisari, osakkeen omistaja 49.9 %
 * Tuotantotiimi, kissamiehet, Kalle, Kille, Pelle ja Pöppö
 * SuurAsiakas1, ThugGuys Oy, yritysasiakas
