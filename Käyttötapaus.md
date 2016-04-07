@@ -1,7 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Pallokone
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Pallokoneella ammutaan yksi pallo.
 
 ## Kuva
 
