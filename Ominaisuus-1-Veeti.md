@@ -19,7 +19,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * _Käyttäjänä haluan, että voin helposti kytkeä lisälaitteita PetCapsuleen, ilman suurempia ongelmia._
 * _Kehittäjänä toivon, että lisälaiteportti ei aiheuttaisi suurempia kytkentäongelmia._
-#3
 
 ### Käyttöliittymänäkymä/mock
 
@@ -28,26 +27,25 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* 
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Portissa tulee olla suojus, joten portti on lialta suojattu
+* Portin pinnit tulee olla kulta päällysteiset
+* Portin suojaluukku ei tule avautua vahingossa jos siihen ei olla liittämässä lisälaitetta
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Portin tulee tunnistaa liitetty laite automaattisesti
+* Laitteen tunnistukseen käytetty aika tulisi olla enintään 1 sekunti
+* Portin koodaukseen käytettävä kirjasto tulisi olla helposti saatavilla
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Rajauksia ei tulisi olla olleskaan
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* On huomioitava, että lisälaitteen liitin on kunnolla asetettu porttiin.
 
-
-### Aikataulu/Roadmap
 
 
 
