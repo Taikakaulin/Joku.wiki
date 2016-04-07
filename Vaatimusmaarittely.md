@@ -21,10 +21,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 ```
   * Täältä löytyy petcapsuleen liittyvää tietoa ja suunitelmia
 ```
-### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
 
 ### Tilaaja
 
