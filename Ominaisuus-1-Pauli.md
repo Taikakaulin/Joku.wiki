@@ -10,9 +10,9 @@ VideoPuhelu -ominaisuudella voi soittaa videopuhelun lemmikilleen, mikä toimii 
 
 ### Käyttötapaukset (Use Cases)
 
-Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [http://i.imgur.com/8oC9KS8.png](link to use case)
+
+![http://i.imgur.com/8oC9KS8.png](link to use case)
 
 
 
