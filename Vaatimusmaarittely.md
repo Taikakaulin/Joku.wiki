@@ -61,7 +61,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-[comment]: <> (http://i.imgur.com/1yiA9EG.png)
+[//]: # "http://i.imgur.com/1yiA9EG.png"
 ![](http://i.imgur.com/bgwVgRV.png)
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
