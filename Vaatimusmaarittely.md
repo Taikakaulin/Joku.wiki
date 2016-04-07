@@ -70,6 +70,7 @@ Tunnistetut asiakasprofiilit
 
 ## Sidosryhmäkartta (Stakeholder map)
 
+![](http://i.imgur.com/1yiA9EG.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
@@ -129,7 +130,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 ### Käyttötapaus 3
 ![Simo](http://i.imgur.com/9OXuapw.png)
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
 
 
 
