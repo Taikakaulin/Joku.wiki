@@ -17,12 +17,6 @@ Tutkitaan toimiiko kone odotetusti pallokoneen ollessa tyhjä
 
 Tarkastetaan, ettei pallokone yritä ampua palloa koneesta sen ollessa tyhjä.
 
-### Linkit
-
-  * Vaatimus: [REQID10202]() Pallokoneen ei tule yrittää ampumisfunktiota
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: []()
-
 ### Alkutilanne (Pre-state): 
 
 Pallokone on valmiustilassa.
