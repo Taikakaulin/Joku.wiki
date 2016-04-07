@@ -18,7 +18,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan, että voin leikittää lemmikkiäni myös ollessani poissa kotoa_
-* _Kehittäjänä haluan, että pallokoneen toiminnallisuutta voidaan muokata_
+* _Kehittäjänä toivon, että pallokoneen toiminnallisuutta voidaan muokata_
 
 ### Käyttöliittymänäkymä/mock
 
