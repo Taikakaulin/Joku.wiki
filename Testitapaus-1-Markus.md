@@ -1,13 +1,13 @@
 ### Testitapaus ID  : PetCapsulen ovi on jäänyt auki
 
-  * Testitapauksen suunnittelija: MArkus
+  * Testitapauksen suunnittelija: Markus
   * Testitapauksen hyväksyjä: Hyväksyjä
   * Luontipvm : 31.03.2016
 
 ### Päivityshistoria
 
 * versio 0.1 - 31.03.2016 - Hyväksyjä - testitapaus hyväksytty
-* versio 0.1 - 31.03.2016 - Markus- testitapaus luotu
+* versio 0.1 - 31.03.2016 - Markus - testitapaus luotu
 
 ### Testin kuvaus
 PetCapsulen ovi on jäänyt auki vaikka sen pitäisi olla kiinni ja kissa on karannut.
