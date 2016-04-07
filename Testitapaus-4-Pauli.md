@@ -16,11 +16,6 @@ Tutkitaan, että miten menetellä jos sisäänkirjautuminen epäonnistuu
 
 Käyttäjän auttaminen ja opasteet kirjautumisessa aiheutuvissa ongelmissa
 
-### Linkit
-
-  * Vaatimus: [REQID10202]() Käyttäjällä mahdollisuus vaihtaa salasana
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: []()
 
 ### Alkutilanne (Pre-state): 
 
