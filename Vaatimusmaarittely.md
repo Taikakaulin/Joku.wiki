@@ -54,6 +54,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
 ### Sidosryhmät (Stakeholders)
 
+* Johtava osakas, PetLover, osakkeenomistaja 50.1%
 * Pet CO, palveluntarjoaja, lemmikkipuhelinliittymä
 * Rahoittaja1, yrityksen osakas, Massikeisari, osakkeen omistaja 49.9 %
 * Tuotantotiimi, kissamiehet, Kalle, Kille, Pelle ja Pöppö
