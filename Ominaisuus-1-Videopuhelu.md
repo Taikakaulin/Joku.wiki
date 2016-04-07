@@ -52,7 +52,10 @@ VideoPuhelu -ominaisuudella voi soittaa videopuhelun lemmikilleen, mikä toimii 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 * Salasanojen ja tunnuksien tallentuminen serveriin
 
+### Testauksessa huomioitavaa:
 
+* [[https://github.com/Taikakaulin/Joku/wiki/Testi-Kirjautuminen_ep%C3%A4onnistunut]]
+* [[https://github.com/Taikakaulin/Joku/wiki/Testi-Videopuhelu_ep%C3%A4onnistunut]]
 
 
 
