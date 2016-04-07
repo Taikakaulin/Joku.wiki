@@ -11,7 +11,7 @@ VideoPuhelu -ominaisuudella voi soittaa videopuhelun lemmikilleen, mikä toimii 
 ### Käyttötapaukset (Use Cases)
 
 
-
+[[Käyttötapaus Videopuhelu]]
 ![](http://i.imgur.com/8oC9KS8.png)
 
 
