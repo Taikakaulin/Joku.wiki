@@ -112,7 +112,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 ![](http://i.imgur.com/8oC9KS8.png)
 
 ### Käyttötapaus 2 - Pallokone
-![](http://i.imgur.com/fZ3T9Md.png)
+[[Käyttötapaus Pallokone]]
 
 ### Käyttötapaus 3 - Hälytys
 ![Simo](http://i.imgur.com/9OXuapw.png)
