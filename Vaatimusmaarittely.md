@@ -56,8 +56,6 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 * Boikotoija, kiusantekijä
 * CatCapsule Oy, kilpailija
 
-Tunnistetut asiakasprofiilit 
-
 ## Asiakasprofiilit (Customer Profiles)
 
 * Asiakas 1, Jarmo Purnu, 28, tradenomi, Muurame
