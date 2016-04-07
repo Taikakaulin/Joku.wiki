@@ -57,10 +57,9 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 * Tennispallo OY, Pallojen valmistaja 
 * Rahoittaja1, yrityksen osakas, Massikeisari, osakkeen omistaja 49.9 %
 * Tuotantotiimi, kissamiehet, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakas1, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+* SuurAsiakas1, ThugGuys Oy, yritysasiakas
+* Boikotoija, kiusantekijä
+* CatCapsule Oy, kilpailija
 
 Tunnistetut asiakasprofiilit 
 
