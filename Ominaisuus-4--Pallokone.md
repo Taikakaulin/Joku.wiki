@@ -41,7 +41,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Testauksessa huomioitavaa:
 
 * [[Testi Pallokone_tyhjä]]
-* 
+* [[Testi Pallokone_ampuminen]]
 
 
 ### Aikataulu/Roadmap
