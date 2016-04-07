@@ -108,13 +108,13 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
 ## Käyttötapaukset
 
-### Käyttötapaus 1
+### Käyttötapaus 1 - Videopuhelu
 ![](http://i.imgur.com/8oC9KS8.png)
 
-### Käyttötapaus 2
+### Käyttötapaus 2 - Pallokone
 ![](http://i.imgur.com/fZ3T9Md.png)
 
-### Käyttötapaus 3
+### Käyttötapaus 3 - Hälytys
 ![Simo](http://i.imgur.com/9OXuapw.png)
 
 
