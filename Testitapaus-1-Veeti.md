@@ -19,9 +19,8 @@ Tutkitaan, ettei pallo lennä liian kovaa, mutta silti riittävän pitkälle.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Pallokoneen täytyy ampua pallo koneesta 
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: []()
+  * Vaatimus: Pallokoneen täytyy ampua pallo koneesta 
+  * Ominaisuus: Pallokone
 
 ### Alkutilanne (Pre-state): 
 
