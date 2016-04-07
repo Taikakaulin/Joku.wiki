@@ -43,11 +43,11 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 
 ### Sidosryhmät (Stakeholders)
 
-* Johtava osakas, PetLover, osakkeenomistaja 50.1%
+* PetLover, johtava osakas, osakkeenomistaja 50.1%
 * Pet CO, palveluntarjoaja, lemmikkipuhelinliittymä
-* Rahoittaja1, yrityksen osakas, Massikeisari, osakkeen omistaja 49.9 %
-* Tuotantotiimi, kissamiehet, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakas1, ThugGuys Oy, yritysasiakas
+* Massikeisari, yrityksen osakas ja rahoittaja, osakkeen omistaja 49.9 %
+* Kissamiehet, tuotantotiimi, Kalle, Kille, Pelle ja Pöppö
+* ThugGuys Oy, suurasiakas, yritysasiakas
 * Boikotoija, kiusantekijä
 * CatCapsule Oy, kilpailija
 
