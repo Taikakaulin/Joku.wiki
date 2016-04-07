@@ -15,7 +15,7 @@ Tutkitaan lentääkö pallo ampuessa.
 
 ### Testin tavoite
 
-Tutkitaan, ettei pallo lennä liian kovaa, mutta silti riittävän pitkälle.
+Pallon tulisi lähteä koneesta
 
 ### Alkutilanne (Pre-state): 
 
