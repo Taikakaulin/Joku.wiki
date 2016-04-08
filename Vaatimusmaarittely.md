@@ -98,7 +98,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
   * [[Ominaisuus 3 Hälytys]]
   * Yhdistää Petcapsulen hälytys palveluun.
   * Internet valmiudet, hälytys anturi, sireeni, API hälytys palveluun
-  * Testit:
+  * Testit:[[Testi Avoin_ovi]]
 
 ### Ominaisuus 4 - Pallokone
 
