@@ -116,7 +116,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
 [[Käyttötapaus Pallokone]]
 
 ### Käyttötapaus 3 - Hälytys
-![Simo](http://i.imgur.com/9OXuapw.png)
+[[Käyttötapaus Hälytys]]
 
 ### Käyttötapaus 4 - Lisälaiteportti
 [[Käyttötapaus Lisälaiteportti]]
