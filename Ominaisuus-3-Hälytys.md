@@ -12,9 +12,7 @@ Sovellus ilmoittaa oven auki jäämisestä ja eläimen kapsulista poistumisesta
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
+[[]]
 
 ### Alustavat käyttäjätarinat (User Stories)
 
