@@ -91,7 +91,7 @@ Dokumentin tehtävänä on määrittää PetCapsule -tuotteen vaatimukset ja mah
   * [[Ominaisuus 2 Lisälaiteportti]]
   * Portti johon käyttäjä voi helposti yhdistää petcapsule yhteensopivan lisälaitteen.
   * Datansiirtoportti, interface, ajuri
-  * Testit:
+  * Testit:(Ei ole)
 
 ### Ominaisuus 3 - Hälytys
 
