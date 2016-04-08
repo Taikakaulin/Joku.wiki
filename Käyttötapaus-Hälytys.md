@@ -4,7 +4,7 @@ Hälytys laukeaa
 
 ## Kuva
 
-![](http://i.imgur.com/9OXuapw.png)
+![](http://i.imgur.com/4gxDesu.png)
 
 ###Laatija - Markus Jylhänkangas
 
